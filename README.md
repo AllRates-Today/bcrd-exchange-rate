@@ -32,12 +32,12 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-07 by Banco Central de la República Dominicana — 2 rates. Updated 2026-12-08.</summary>
+<summary>Table as text: published 2026-12-08 by Banco Central de la República Dominicana — 2 rates. Updated 2026-12-09.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| USD | DOP | buy | 61.5136 |
-| USD | DOP | sell | 61.9144 |
+| USD | DOP | buy | 61.613 |
+| USD | DOP | sell | 62.045 |
 
 </details>
 

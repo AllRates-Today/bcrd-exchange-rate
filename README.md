@@ -32,26 +32,26 @@ The image is rendered live, so it follows the central bank's publications on npm
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-29 by Banco Central de la República Dominicana — 16 rates. Updated 2026-12-29.</summary>
+<summary>Table as text: published 2026-12-30 by Banco Central de la República Dominicana — 16 rates. Updated 2026-12-30.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | DOP | reference | 39.879 |
-| BRL | DOP | reference | 10.7965 |
-| CAD | DOP | reference | 42.6804 |
-| CHF | DOP | reference | 70.8577 |
-| CNY | DOP | reference | 9.1882 |
-| DKK | DOP | reference | 8.7447 |
-| EUR | DOP | reference | 65.3736 |
-| GBP | DOP | reference | 78.4459 |
-| JPY | DOP | reference | 0.3769 |
-| NOK | DOP | reference | 6.1421 |
-| SEK | DOP | reference | 5.8172 |
-| USD | DOP | buy | 61.3146 |
-| USD | DOP | reference | 61.3146 |
-| USD | DOP | sell | 61.7851 |
-| VES | DOP | reference | 0.0649 |
-| XDR | DOP | reference | 81.4314 |
+| AUD | DOP | reference | 39.9563 |
+| BRL | DOP | reference | 10.8223 |
+| CAD | DOP | reference | 42.693 |
+| CHF | DOP | reference | 70.7552 |
+| CNY | DOP | reference | 9.2229 |
+| DKK | DOP | reference | 8.746 |
+| EUR | DOP | reference | 65.121 |
+| GBP | DOP | reference | 78.0844 |
+| JPY | DOP | reference | 0.3776 |
+| NOK | DOP | reference | 6.1397 |
+| SEK | DOP | reference | 5.8204 |
+| USD | DOP | buy | 61.4523 |
+| USD | DOP | reference | 61.4523 |
+| USD | DOP | sell | 61.883 |
+| VES | DOP | reference | 0.0648 |
+| XDR | DOP | reference | 81.4349 |
 
 </details>
 

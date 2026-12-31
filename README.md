@@ -32,7 +32,7 @@ The image is rendered live, so it follows the central bank's publications on npm
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-30 by Banco Central de la República Dominicana — 16 rates. Updated 2026-12-30.</summary>
+<summary>Table as text: published 2026-12-31 by Banco Central de la República Dominicana — 16 rates. Updated 2026-12-31.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
